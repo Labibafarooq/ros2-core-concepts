@@ -1,0 +1,23 @@
+[37;1m2025-10-19 22:23:15.618 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7001: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.619 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7002: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.621 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7014: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.622 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7015: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.622 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7017: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.622 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7018: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.623 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7019: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.624 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7022: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.624 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7023: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.624 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7024: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2025-10-19 22:23:15.624 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7026: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+Waiting for an action server to become available...
+Sending goal:
+     target: 2.0
+
+Goal accepted with ID: c20b82c5098247eb88158e2c5db29cbe
+
+Result:
+    success: true
+total_time: 0.001048292004270479
+message: Reached target (|err|=0.0000)
+
+Goal finished with status: SUCCEEDED

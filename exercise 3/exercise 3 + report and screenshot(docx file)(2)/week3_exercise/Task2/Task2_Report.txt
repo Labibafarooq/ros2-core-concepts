@@ -1,0 +1,14 @@
+Task 2 – Interact with the Server via CLI (2 pts)
+
+Commands used:
+  ros2 action send_goal /slew_to_setpoint week3_exercise/action/SlewToSetpoint "{target: 2.0}" --feedback
+
+Verification:
+- Feedback showed current increasing from 0.05 to 2.0 and error decreasing to 0.0.
+- Final result (see final_result.txt):
+    success: true
+    total_time: 4.031109472998651
+    message: Reached target (|err|=0.0000)
+
+Summary sentence (see feedback_summary.txt):
+The feedback messages show the actuator's current position and the remaining error between the target and current values; as the goal executes, the current increases and the error decreases to zero when the target is reached within tolerance.

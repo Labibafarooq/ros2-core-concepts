@@ -1,0 +1,1 @@
+The feedback messages show the actuator's current position and the remaining error between the target and current values; as the goal executes, the current increases and the error decreases to zero when the target is reached within tolerance.

@@ -1,0 +1,6 @@
+week3_exercise:
+  ros__parameters:
+    rate_hz: 10.0
+    max_velocity: 0.5
+    tolerance: 0.02
+    initial_position: 0.0

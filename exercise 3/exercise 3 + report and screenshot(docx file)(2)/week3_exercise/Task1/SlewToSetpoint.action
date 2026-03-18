@@ -1,0 +1,11 @@
+# Goal (desired setpoint)
+float64 target
+---
+# Result (reported when finished)
+bool success
+float64 total_time    # seconds from accept to finish
+string message
+---
+# Feedback (streamed while slewing)
+float64 current       # current position
+float64 error         # remaining error = target - current

@@ -1,0 +1,38 @@
+[0.873s] Invoking command in '/home/hproc03/ros2_ws/src/week4_exercise': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/week4_exercise build --build-base /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/build install --record /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/install.log --single-version-externally-managed install_data
+[1.054s] running egg_info
+[1.054s] creating build/week4_exercise/week4_exercise.egg-info
+[1.064s] writing build/week4_exercise/week4_exercise.egg-info/PKG-INFO
+[1.064s] writing dependency_links to build/week4_exercise/week4_exercise.egg-info/dependency_links.txt
+[1.064s] writing entry points to build/week4_exercise/week4_exercise.egg-info/entry_points.txt
+[1.064s] writing requirements to build/week4_exercise/week4_exercise.egg-info/requires.txt
+[1.064s] writing top-level names to build/week4_exercise/week4_exercise.egg-info/top_level.txt
+[1.065s] writing manifest file 'build/week4_exercise/week4_exercise.egg-info/SOURCES.txt'
+[1.132s] reading manifest file 'build/week4_exercise/week4_exercise.egg-info/SOURCES.txt'
+[1.133s] writing manifest file 'build/week4_exercise/week4_exercise.egg-info/SOURCES.txt'
+[1.134s] running build
+[1.134s] running build_py
+[1.134s] creating /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/build
+[1.134s] creating /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/build/lib
+[1.134s] creating /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/build/lib/week4_exercise
+[1.134s] copying week4_exercise/__init__.py -> /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/build/lib/week4_exercise
+[1.135s] copying week4_exercise/static_broadcaster.py -> /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/build/lib/week4_exercise
+[1.135s] running install
+[1.147s] running install_lib
+[1.177s] creating /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/lib/python3.12/site-packages/week4_exercise
+[1.177s] copying /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/build/lib/week4_exercise/__init__.py -> /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/lib/python3.12/site-packages/week4_exercise
+[1.177s] copying /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/build/lib/week4_exercise/static_broadcaster.py -> /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/lib/python3.12/site-packages/week4_exercise
+[1.178s] byte-compiling /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/lib/python3.12/site-packages/week4_exercise/__init__.py to __init__.cpython-312.pyc
+[1.179s] byte-compiling /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/lib/python3.12/site-packages/week4_exercise/static_broadcaster.py to static_broadcaster.cpython-312.pyc
+[1.181s] running install_data
+[1.181s] creating /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/share/ament_index
+[1.181s] creating /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/share/ament_index/resource_index
+[1.182s] creating /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/share/ament_index/resource_index/packages
+[1.182s] copying resource/week4_exercise -> /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/share/ament_index/resource_index/packages
+[1.182s] copying package.xml -> /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/share/week4_exercise
+[1.182s] copying README.md -> /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/share/week4_exercise
+[1.182s] running install_egg_info
+[1.214s] Copying build/week4_exercise/week4_exercise.egg-info to /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/lib/python3.12/site-packages/week4_exercise-0.0.1-py3.12.egg-info
+[1.215s] running install_scripts
+[1.396s] Installing static_broadcaster script to /home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/lib/week4_exercise
+[1.397s] writing list of installed files to '/home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/install.log'
+[1.441s] Invoked command in '/home/hproc03/ros2_ws/src/week4_exercise' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hproc03/ros2_ws/src/week4_exercise/install/week4_exercise/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/week4_exercise build --build-base /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/build install --record /home/hproc03/ros2_ws/src/week4_exercise/build/week4_exercise/install.log --single-version-externally-managed install_data

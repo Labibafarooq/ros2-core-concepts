@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>week5_exercise</name>
+  <version>0.0.0</version>
+  <description>Week5 Exercise - TurtleBot3 Sense-Plan-Explain</description>
+  <maintainer email="student@example.com">student</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- Build tool -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- Core dependencies -->
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+  <depend>diagnostic_msgs</depend>
+
+  <!-- Task 3 (multi-goal navigation) -->
+  <depend>nav2_msgs</depend>
+  <depend>ament_index_python</depend>
+
+  <!-- Test dependencies -->
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

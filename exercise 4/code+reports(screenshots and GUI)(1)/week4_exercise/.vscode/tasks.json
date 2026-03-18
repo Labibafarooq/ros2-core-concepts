@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build week4_exercise",
+      "type": "shell",
+      "command": "bash -lc 'cd ~/ros2_ws && colcon build --packages-select week4_exercise --event-handlers console_direct+'"
+    },
+    {
+      "label": "Launch week4_task3",
+      "type": "shell",
+      "dependsOn": "Build week4_exercise",
+      "command": "bash -lc 'source /opt/ros/jazzy/setup.bash && source ~/ros2_ws/install/setup.bash && ros2 launch week4_exercise week4_task3.launch.py'"
+    }
+  ]
+}
